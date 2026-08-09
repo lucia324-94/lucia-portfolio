@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700">
+  <rect width="900" height="700" fill="#dedad0"/>
+  <rect x="10" y="10" width="880" height="680" fill="none" stroke="#0a0a0a" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <text x="450" y="335" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#0a0a0a" text-anchor="middle">REPLACE IMAGE</text>
+  <text x="450" y="362" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#555" text-anchor="middle">work/mg-house.jpg</text>
+  <text x="450" y="382" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#777" text-anchor="middle">MG House — grid thumbnail, 900x700</text>
+</svg>

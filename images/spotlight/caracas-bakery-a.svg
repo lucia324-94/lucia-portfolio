@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1150" viewBox="0 0 900 1150">
+  <rect width="900" height="1150" fill="#dedad0"/>
+  <rect x="10" y="10" width="880" height="1130" fill="none" stroke="#0a0a0a" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <text x="450" y="560" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#0a0a0a" text-anchor="middle">REPLACE IMAGE</text>
+  <text x="450" y="590" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#555" text-anchor="middle">spotlight/caracas-bakery-a.jpg</text>
+  <text x="450" y="612" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#777" text-anchor="middle">Detail shot, portrait, 900x1150</text>
+</svg>

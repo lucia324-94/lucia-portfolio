@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="800" viewBox="0 0 1400 800">
+  <rect width="1400" height="800" fill="#dedad0"/>
+  <rect x="10" y="10" width="1380" height="780" fill="none" stroke="#0a0a0a" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <text x="700" y="385" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#0a0a0a" text-anchor="middle">REPLACE IMAGE</text>
+  <text x="700" y="418" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#555" text-anchor="middle">spotlight/mg-house-a.jpg</text>
+  <text x="700" y="442" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#777" text-anchor="middle">Full-bleed wide shot, 1400x800</text>
+</svg>
